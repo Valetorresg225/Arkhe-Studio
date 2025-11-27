@@ -1,0 +1,174 @@
+[00:00:00.576] Server  LOG      ✓ Ready in 393ms
+[00:00:14.948] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:15.080] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:15.080] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:15.080] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764281298872}
+[00:06:38.585] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:38.699] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:06:38.699] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:06:38.699] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764281682440}
+[00:06:43.925] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:44.035] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:06:44.035] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:06:44.035] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764281687775}
+[00:06:44.563] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:44.672] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:06:44.672] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:06:44.672] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764281688413}
+[00:12:26.442] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:26.566] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:12:26.566] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:12:26.566] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764282030305}
+[00:13:30.596] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:30.709] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:13:30.709] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:13:30.709] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764282094448}
+[00:16:07.397] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:07.519] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:07.519] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:16:07.519] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764282251257}
+[00:16:30.471] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:30.585] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:30.585] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:16:30.585] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764282274321}
+[00:17:34.958] Browser ERROR   ./components/impact-section.tsx:96:6
+Parsing ecmascript source code failed
+  94 |         ))}
+  95 |       </div>
+> 96 |     </section>
+     |      ^^^^^^^^^
+  97 |   );
+  98 | }
+  99 |
+
+Unterminated regexp literal
+
+Import trace:
+  Server Component:
+    ./components/impact-section.tsx
+    ./app/page.tsx
+[00:17:41.676] Browser ERROR   ./components/impact-section.tsx:95:6
+Parsing ecmascript source code failed
+  93 |         ))}
+  94 |       </div>
+> 95 |     </section>
+     |      ^^^^^^^^^
+  96 |   );
+  97 | }
+  98 |
+
+Unterminated regexp literal
+
+Import trace:
+  Server Component:
+    ./components/impact-section.tsx
+    ./app/page.tsx
+[00:18:09.414] Browser ERROR   ./components/impact-section.tsx:95:6
+Parsing ecmascript source code failed
+  93 |         ))}
+  94 |       </div>
+> 95 |     </section>
+     |      ^^^^^^^^^
+  96 |   );
+  97 | }
+  98 |
+
+Unterminated regexp literal
+
+Import trace:
+  Server Component:
+    ./components/impact-section.tsx
+    ./app/page.tsx
+[00:18:15.039] Browser ERROR   ./components/impact-section.tsx:94:6
+Parsing ecmascript source code failed
+  92 |         ))}
+  93 |       </div>
+> 94 |     </section>
+     |      ^^^^^^^^^
+  95 |   );
+  96 | }
+  97 |
+
+Unterminated regexp literal
+
+Import trace:
+  Server Component:
+    ./components/impact-section.tsx
+    ./app/page.tsx
+[00:18:28.884] Browser ERROR   ./components/impact-section.tsx:94:6
+Parsing ecmascript source code failed
+  92 |         ))}
+  93 |       </div>
+> 94 |     </section>
+     |      ^^^^^^^^^
+  95 |   );
+  96 | }
+  97 |
+
+Unterminated regexp literal
+
+Import trace:
+  Server Component:
+    ./components/impact-section.tsx
+    ./app/page.tsx
+[00:18:28.884] Browser ERROR   ./components/manifesto-section.tsx:95:13
+Parsing ecmascript source code failed
+  93 |           </button>
+  94 |         </div>
+> 95 |       </div>
+     |             ^
+
+Expected '</', got '<eof>'
+
+Import trace:
+  Server Component:
+    ./components/manifesto-section.tsx
+    ./app/page.tsx
+[00:18:39.867] Browser ERROR   ./components/impact-section.tsx:94:6
+Parsing ecmascript source code failed
+  92 |         ))}
+  93 |       </div>
+> 94 |     </section>
+     |      ^^^^^^^^^
+  95 |   );
+  96 | }
+  97 |
+
+Unterminated regexp literal
+
+Import trace:
+  Server Component:
+    ./components/impact-section.tsx
+    ./app/page.tsx
+[00:21:16.008] Browser ERROR   ./components/impact-section.tsx:57:13
+Parsing ecmascript source code failed
+  55 |             className="mb-4"
+  56 |             
+> 57 |             }}
+     |             ^
+  58 |           >
+  59 |             Creamos proyectos que
+  60 |           </p>
+
+Expected '</', got '}'
+
+Import trace:
+  Server Component:
+    ./components/impact-section.tsx
+    ./app/page.tsx
+[00:21:21.891] Browser ERROR   ./components/impact-section.tsx:57:13
+Parsing ecmascript source code failed
+  55 |             className="mb-4"
+  56 |             style={{ fontFamily: 'Bebas Neue Expanded, sans-serif', fontSize: '40px', color: '#dcd7d4', fontStretch: 'expanded' }}
+> 57 |             }}
+     |             ^
+  58 |           >
+  59 |             Creamos proyectos que
+  60 |           </p>
+
+Expected '</', got '}'
+
+Import trace:
+  Server Component:
+    ./components/impact-section.tsx
+    ./app/page.tsx
