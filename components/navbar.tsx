@@ -8,10 +8,10 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
 
   const links = [
-    { name: "Inicio", href: "#" },
-    { name: "Nosotros", href: "#nosotros" },
-    { name: "Portafolio", href: "#portafolio" },
-    { name: "Contacto", href: "#contacto" },
+    { name: "Inicio", href: "/" },
+    { name: "Nosotros", href: "/nosotros" },
+    { name: "Portafolio", href: "/portafolio" },
+    { name: "Contacto", href: "/contacto" },
   ]
 
   return (

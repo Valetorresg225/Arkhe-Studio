@@ -2,12 +2,12 @@
 
 export default function PhotoGrid() {
   const images = [
-    { src: "/hand-holding-pomegranate-red-seeds-artistic-editor.jpg", alt: "Portfolio 1" },
-    { src: "/yellow-hot-sauce-bottle-product-photography-red-ba.jpg", alt: "Portfolio 2" },
-    { src: "/coffee-beans-scattered-product-photography.jpg", alt: "Portfolio 3" },
-    { src: "/red-neon-lights-abstract-photography.jpg", alt: "Portfolio 4" },
-    { src: "/shirtless-model-fashion-editorial-photography.jpg", alt: "Portfolio 5" },
-    { src: "/fashion-portrait-red-tones-editorial.jpg", alt: "Portfolio 6" },
+    { src: "/foto-1.jpg", alt: "Portfolio 1" },
+    { src: "/foto-2.jpg", alt: "Portfolio 2" },
+    { src: "/foto-3.jpg", alt: "Portfolio 3" },
+    { src: "/foto-4.jpg", alt: "Portfolio 4" },
+    { src: "/foto-5.jpg", alt: "Portfolio 5" },
+    { src: "/foto-6.jpg", alt: "Portfolio 6" },
   ]
 
   return (

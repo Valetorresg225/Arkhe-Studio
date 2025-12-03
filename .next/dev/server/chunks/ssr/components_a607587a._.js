@@ -21,11 +21,11 @@ function Navbar() {
     const links = [
         {
             name: "Inicio",
-            href: "#"
+            href: "/"
         },
         {
             name: "Nosotros",
-            href: "#nosotros"
+            href: "/nosotros"
         },
         {
             name: "Portafolio",
@@ -171,16 +171,16 @@ function ThreeDButton() {
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                 className: "absolute left-1/2 top-1/2 pointer-events-none",
                 style: {
-                    transform: 'translate(-50%, -50%)',
+                    transform: 'translate(-50%, -60%)',
                     fontFamily: 'Bebas Neue, sans-serif',
-                    fontSize: 80,
+                    fontSize: 30,
                     color: '#a52b2a',
                     textTransform: 'uppercase',
                     fontWeight: 700,
                     letterSpacing: '1px',
                     textShadow: '0 1px 6px #fff, 0 1px 2px #888'
                 },
-                children: "CONÓCENOS"
+                children: "CONTÁCTANOS"
             }, void 0, false, {
                 fileName: "[project]/components/three-d-button.tsx",
                 lineNumber: 16,
@@ -207,27 +207,27 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 function PhotoGrid() {
     const images = [
         {
-            src: "/hand-holding-pomegranate-red-seeds-artistic-editor.jpg",
+            src: "/foto-1.jpg",
             alt: "Portfolio 1"
         },
         {
-            src: "/yellow-hot-sauce-bottle-product-photography-red-ba.jpg",
+            src: "/foto-2.jpg",
             alt: "Portfolio 2"
         },
         {
-            src: "/coffee-beans-scattered-product-photography.jpg",
+            src: "/foto-3.jpg",
             alt: "Portfolio 3"
         },
         {
-            src: "/red-neon-lights-abstract-photography.jpg",
+            src: "/foto-4.jpg",
             alt: "Portfolio 4"
         },
         {
-            src: "/shirtless-model-fashion-editorial-photography.jpg",
+            src: "/foto-5.jpg",
             alt: "Portfolio 5"
         },
         {
-            src: "/fashion-portrait-red-tones-editorial.jpg",
+            src: "/foto-6.jpg",
             alt: "Portfolio 6"
         }
     ];

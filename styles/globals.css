@@ -1,3 +1,11 @@
+@keyframes zoomInOut {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+  100% { transform: scale(1); }
+}
+.animate-zoom-in-out {
+  animation: zoomInOut 3s ease-in-out infinite;
+}
 /* Color para textos principales (hero y menú) */
 .text-catacomb {
   color: #030303 !important;

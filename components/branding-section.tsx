@@ -6,34 +6,37 @@ export default function BrandingSection() {
       <div className="max-w-[1920px] mx-auto grid md:grid-cols-2 gap-12 md:gap-20 items-center">
         {/* Left: Text */}
         <div className="space-y-8">
-          <p className="text-catacomb font-mono text-lg md:text-xl leading-relaxed max-w-lg">
-            Redefinimos marcas, experiencias
-            <br />
-            visuales y sensoriales que
+          <p
+            className="text-catacomb max-w-lg text-[30px] md:text-[30px] lg:text-[30px] xl:text-[30px]"
+            style={{ fontFamily: 'bebas-neue-pro-expanded, sans-serif', color: '#dcd7d4', fontStretch: 'expanded' }}
+          >
+            Redefinimos marcas, experiencias y mundos visuales que
           </p>
-          <h2 className="text-dark-ruby text-5xl md:text-7xl lg:text-8xl leading-none tracking-tight">NO SE OLVIDAN</h2>
-          <p className="text-catacomb font-mono text-lg md:text-xl leading-relaxed max-w-lg">
-            Creamos en el poder del concepto,
-            <br />
-            el artificio y la experiencia.
+          <h2
+            className="text-catacomb text-7xl md:text-9xl lg:text-[10rem] leading-none tracking-tight"
+            style={{ color: '#a52b2a' }}
+          >
+            NO SE OLVIDAN
+          </h2>
+          <p
+            className="text-catacomb max-w-lg text-[30px] md:text-[30px] lg:text-[30px] xl:text-[30px]"
+            style={{ fontFamily: 'bebas-neue-pro-expanded, sans-serif', color: '#dcd7d4', fontStretch: 'expanded' }}
+          >
+            Creemos en el poder del concepto, la estética y lo experimental
           </p>
-          <ThreeDButton />
+          <ThreeDButton text="CONTÁCTANOS" />
         </div>
 
         {/* Right: Business Cards */}
-        <div className="relative h-[400px] md:h-[600px]">
+        <div className="relative h-[400px] md:h-[700px]">
           <img
-            src="/pink-and-purple-spiral-logo-business-cards-editori.jpg"
+            src="/aurea.svg"
             alt="Business Cards"
             className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
           />
         </div>
       </div>
 
-      {/* Secondary Image Row */}
-      <div className="mt-12 md:mt-20">
-        <img src="/pink-red-gradient-business-cards-branding-material.jpg" alt="Branding Materials" className="w-full h-48 md:h-80 object-cover" />
-      </div>
     </section>
   )
 }

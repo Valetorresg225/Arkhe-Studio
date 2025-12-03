@@ -38,7 +38,10 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es" className={`${anton.variable} ${bebasNeue.variable}`}>
+    <html lang="es" className={`${anton.variable} ${bebasNeue.variable}`}> 
+      <head>
+        <link rel="stylesheet" href="https://use.typekit.net/acg6kqe.css" />
+      </head>
       <body className="font-sans antialiased">
         {children}
         <Analytics />

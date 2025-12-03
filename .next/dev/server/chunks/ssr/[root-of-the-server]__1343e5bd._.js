@@ -286,220 +286,158 @@ __turbopack_context__.s([
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
 ;
 function ImpactSection() {
-    // DATOS DE LAS 4 TARJETAS
-    const projects = [
-        {
-            id: 1,
-            title: "LOSTLY",
-            category: "Branding / Webflow",
-            color: "#1a1a1a",
-            textColor: "#DCD7D4",
-            image: "https://images.unsplash.com/photo-1481437156560-3205f6a55735?q=80&w=2990&auto=format&fit=crop"
-        },
-        {
-            id: 2,
-            title: "BELAROSA",
-            category: "Strategy / Identity",
-            color: "#70000E",
-            textColor: "#ffffff",
-            image: "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?q=80&w=2940&auto=format&fit=crop"
-        },
-        {
-            id: 3,
-            title: "VITALITY",
-            category: "Packaging Design",
-            color: "#D2C7B9",
-            textColor: "#030303",
-            image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=2787&auto=format&fit=crop"
-        },
-        {
-            id: 4,
-            title: "TAVOLAGO",
-            category: "Digital Experience",
-            color: "#A63830",
-            textColor: "#ffffff",
-            image: "https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=2864&auto=format&fit=crop"
-        }
-    ];
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         id: "proyectos",
-        className: "bg-black relative",
+        className: "relative bg-black py-20 md:py-32 px-4 md:px-16 lg:px-24",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-center gap-12 py-20 px-4 md:px-0 lg:px-0",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "container mx-auto px-6 py-20",
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid grid-cols-1 md:grid-cols-2 gap-12 items-center",
+                className: "max-w-[1920px] mx-auto grid md:grid-cols-2 gap-12 md:gap-50 items-center",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "w-full flex items-center justify-start",
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                            src: "/vinyl-charlixcx.png",
+                            alt: "Vinyl Record",
+                            className: "h-[520px] w-[700px] object-left object-cover"
+                        }, void 0, false, {
+                            fileName: "[project]/components/impact-section.tsx",
+                            lineNumber: 10,
+                            columnNumber: 11
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/components/impact-section.tsx",
+                        lineNumber: 9,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "flex flex-col items-start justify-center w-full",
                         children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "w-full flex items-center justify-start",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                    src: "/vinyl-charlixcx.png",
-                                    alt: "Vinyl Record",
-                                    className: "w-full max-w-[600px] h-auto object-cover object-left",
-                                    style: {
-                                        objectPosition: 'left'
-                                    }
-                                }, void 0, false, {
-                                    fileName: "[project]/components/impact-section.tsx",
-                                    lineNumber: 48,
-                                    columnNumber: 17
-                                }, this)
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "mb-4",
+                                style: {
+                                    fontFamily: 'Bebas Neue Expanded, sans-serif',
+                                    fontSize: '40px',
+                                    color: '#dcd7d4',
+                                    fontStretch: 'expanded'
+                                },
+                                children: "Creamos proyectos que"
                             }, void 0, false, {
                                 fileName: "[project]/components/impact-section.tsx",
-                                lineNumber: 47,
-                                columnNumber: 15
+                                lineNumber: 14,
+                                columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "flex flex-col items-start justify-center w-full",
+                                className: "mb-6",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "mb-4",
+                                        className: "text-6xl md:text-7xl lg:text-8xl font-anton leading-none tracking-tight",
                                         style: {
-                                            fontFamily: 'Bebas Neue Expanded, sans-serif',
-                                            fontSize: '40px',
-                                            color: '#dcd7d4',
-                                            fontStretch: 'expanded'
+                                            color: '#a52b2a'
                                         },
-                                        children: "Creamos proyectos que"
+                                        children: "GRITAN."
                                     }, void 0, false, {
                                         fileName: "[project]/components/impact-section.tsx",
-                                        lineNumber: 57,
-                                        columnNumber: 17
+                                        lineNumber: 21,
+                                        columnNumber: 13
                                     }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "mb-6",
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "text-6xl md:text-7xl lg:text-8xl font-anton leading-none tracking-tight",
-                                                style: {
-                                                    color: '#a52b2a'
-                                                },
-                                                children: "GRITAN."
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/impact-section.tsx",
-                                                lineNumber: 64,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "text-6xl md:text-7xl lg:text-8xl font-anton leading-none tracking-tight",
-                                                style: {
-                                                    color: '#dfcbb3'
-                                                },
-                                                children: "PROVOCAN."
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/impact-section.tsx",
-                                                lineNumber: 65,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "text-6xl md:text-7xl lg:text-8xl font-anton leading-none tracking-tight",
-                                                style: {
-                                                    color: '#a52b2a'
-                                                },
-                                                children: "PERMANECEN."
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/impact-section.tsx",
-                                                lineNumber: 66,
-                                                columnNumber: 19
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/components/impact-section.tsx",
-                                        lineNumber: 63,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                        className: "mt-4 flex items-center justify-center border-none bg-transparent p-0 relative",
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "text-6xl md:text-7xl lg:text-8xl font-anton leading-none tracking-tight",
                                         style: {
-                                            height: 60
+                                            color: '#dfcbb3'
                                         },
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                src: "/boton.png",
-                                                alt: "Botón Conócenos",
-                                                style: {
-                                                    height: 60,
-                                                    width: 'auto',
-                                                    display: 'block',
-                                                    objectFit: 'contain'
-                                                }
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/impact-section.tsx",
-                                                lineNumber: 73,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "absolute left-1/2 top-1/2",
-                                                style: {
-                                                    transform: 'translate(-50%, -50%)',
-                                                    fontFamily: 'Bebas Neue, sans-serif',
-                                                    fontSize: 24,
-                                                    color: '#a52b2a',
-                                                    textTransform: 'uppercase',
-                                                    fontWeight: 700,
-                                                    letterSpacing: '1px',
-                                                    pointerEvents: 'none',
-                                                    textShadow: '0 1px 6px #fff, 0 1px 2px #888'
-                                                },
-                                                children: "Conócenos"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/impact-section.tsx",
-                                                lineNumber: 78,
-                                                columnNumber: 19
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
+                                        children: "PROVOCAN."
+                                    }, void 0, false, {
                                         fileName: "[project]/components/impact-section.tsx",
-                                        lineNumber: 69,
-                                        columnNumber: 17
+                                        lineNumber: 22,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "text-6xl md:text-7xl lg:text-8xl font-anton leading-none tracking-tight",
+                                        style: {
+                                            color: '#a52b2a'
+                                        },
+                                        children: "PERMANECEN."
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/impact-section.tsx",
+                                        lineNumber: 23,
+                                        columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/impact-section.tsx",
-                                lineNumber: 56,
-                                columnNumber: 15
+                                lineNumber: 20,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                className: "mt-4 flex items-center justify-center border-none bg-transparent p-0 relative",
+                                style: {
+                                    height: 60
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                        src: "/boton.png",
+                                        alt: "Botón Conócenos",
+                                        style: {
+                                            height: 60,
+                                            width: 'auto',
+                                            display: 'block',
+                                            objectFit: 'contain'
+                                        }
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/impact-section.tsx",
+                                        lineNumber: 30,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "absolute left-1/2 top-1/2",
+                                        style: {
+                                            transform: 'translate(-50%, -50%)',
+                                            fontFamily: 'Bebas Neue, sans-serif',
+                                            fontSize: 24,
+                                            color: '#a52b2a',
+                                            textTransform: 'uppercase',
+                                            fontWeight: 700,
+                                            letterSpacing: '1px',
+                                            pointerEvents: 'none',
+                                            textShadow: '0 1px 6px #fff, 0 1px 2px #888'
+                                        },
+                                        children: "Conócenos"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/impact-section.tsx",
+                                        lineNumber: 35,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/impact-section.tsx",
+                                lineNumber: 26,
+                                columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/impact-section.tsx",
-                        lineNumber: 45,
-                        columnNumber: 13
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/components/impact-section.tsx",
-                    lineNumber: 44,
-                    columnNumber: 11
-                }, this)
-            }, void 0, false, {
-                fileName: "[project]/components/impact-section.tsx",
-                lineNumber: 42,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "container mx-auto px-4 py-20 text-center",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "text-[#DCD7D4] mb-2 tracking-widest",
-                        children: "NUESTRO TRABAJO"
-                    }, void 0, false, {
-                        fileName: "[project]/components/impact-section.tsx",
-                        lineNumber: 102,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                        className: "text-6xl text-white font-anton",
-                        children: "PROYECTOS DESTACADOS"
-                    }, void 0, false, {
-                        fileName: "[project]/components/impact-section.tsx",
-                        lineNumber: 103,
+                        lineNumber: 13,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/impact-section.tsx",
-                lineNumber: 101,
+                lineNumber: 7,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "container mx-auto px-4 py-20 text-center",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                    className: "text-6xl text-white font-anton",
+                    children: "PROYECTOS DESTACADOS"
+                }, void 0, false, {
+                    fileName: "[project]/components/impact-section.tsx",
+                    lineNumber: 57,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/components/impact-section.tsx",
+                lineNumber: 56,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -530,12 +468,12 @@ function ImpactSection() {
                                                 children: project.category
                                             }, void 0, false, {
                                                 fileName: "[project]/components/impact-section.tsx",
-                                                lineNumber: 125,
+                                                lineNumber: 79,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/impact-section.tsx",
-                                            lineNumber: 124,
+                                            lineNumber: 78,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -546,7 +484,7 @@ function ImpactSection() {
                                             children: project.title
                                         }, void 0, false, {
                                             fileName: "[project]/components/impact-section.tsx",
-                                            lineNumber: 129,
+                                            lineNumber: 83,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -558,13 +496,13 @@ function ImpactSection() {
                                             children: "VER CASO "
                                         }, void 0, false, {
                                             fileName: "[project]/components/impact-section.tsx",
-                                            lineNumber: 135,
+                                            lineNumber: 89,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/impact-section.tsx",
-                                    lineNumber: 123,
+                                    lineNumber: 77,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -575,37 +513,72 @@ function ImpactSection() {
                                         className: "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                                     }, void 0, false, {
                                         fileName: "[project]/components/impact-section.tsx",
-                                        lineNumber: 145,
+                                        lineNumber: 99,
                                         columnNumber: 17
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/impact-section.tsx",
-                                    lineNumber: 144,
+                                    lineNumber: 98,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/impact-section.tsx",
-                            lineNumber: 114,
+                            lineNumber: 68,
                             columnNumber: 13
                         }, this)
                     }, project.id, false, {
                         fileName: "[project]/components/impact-section.tsx",
-                        lineNumber: 109,
+                        lineNumber: 63,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/components/impact-section.tsx",
-                lineNumber: 107,
+                lineNumber: 61,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/impact-section.tsx",
-        lineNumber: 40,
+        lineNumber: 6,
         columnNumber: 5
     }, this);
 }
+// DATOS DE LAS 4 TARJETAS
+const projects = [
+    {
+        id: 1,
+        title: "GO PRINK",
+        category: "Branding / Redes Sociales",
+        color: "#1a1a1a",
+        textColor: "#DCD7D4",
+        image: "/go-prink.jpg"
+    },
+    {
+        id: 2,
+        title: "ZEK BAR",
+        category: "Fotografía / Redes Sociales",
+        color: "#70000E",
+        textColor: "#ffffff",
+        image: "/zek.jpg"
+    },
+    {
+        id: 3,
+        title: "GRUPO FORTEX",
+        category: "Branding / Diseño Web",
+        color: "#1a1a1a",
+        textColor: "#ffffff",
+        image: "/fortex.jpg"
+    },
+    {
+        id: 4,
+        title: "NUUP",
+        category: "Diseño Editorial / Redes Sociales",
+        color: "#D2C7B9",
+        textColor: "#030303",
+        image: "/nuup.jpg"
+    }
+];
 }),
 "[project]/components/product-showcase.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
 "use strict";

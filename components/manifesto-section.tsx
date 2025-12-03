@@ -4,13 +4,13 @@ export default function ManifestoSection() {
       <div className="max-w-[1920px] mx-auto grid md:grid-cols-2 gap-12 md:gap-20 items-center">
         {/* Left: Text */}
         <div className="space-y-6">
-          <h2 className="text-catacomb" style={{ fontFamily: 'Bebas Neue Expanded, sans-serif', fontSize: '40px', color: '#dcd7d4', fontStretch: 'expanded' }}>Creemos en</h2>
+          <h2 className="text-catacomb text-[30px] md:text-[40px] lg:text-[40px]" style={{ fontFamily: 'bebas-neue-pro-expanded, sans-serif', color: '#dcd7d4', fontStretch: 'expanded' }}>Creemos en</h2>
           <div className="space-y-2">
             <p className="text-catacomb text-5xl md:text-7xl lg:text-8xl leading-none tracking-tight" style={{ color: '#a52b2a' }}>EL RUIDO.</p>
             <p className="text-catacomb text-5xl md:text-7xl lg:text-8xl leading-none tracking-tight" style={{ color: '#dfcbb3' }}>EL CAOS.</p>
             <p className="text-catacomb text-5xl md:text-7xl lg:text-8xl leading-none tracking-tight" style={{ color: '#a52b2a' }}>LA BELLEZA.</p>
           </div>
-          <p className="text-catacomb" style={{ fontFamily: 'Bebas Neue Expanded, sans-serif', fontSize: '40px', color: '#dcd7d4', fontStretch: 'expanded' }}>
+          <p className="text-catacomb text-[30px] md:text-[40px] lg:text-[40px]" style={{ fontFamily: 'bebas-neue-pro-expanded, sans-serif', color: '#dcd7d4', fontStretch: 'expanded' }}>
             que nace de romper las reglas
           </p>
         </div>
